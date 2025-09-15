@@ -14,12 +14,12 @@ terraform {
 
   required_version = ">= 1.1.0"
 
-  # cloud {
-  #   organization = "test-organization-name-001"
-  #   workspaces {
-  #     name = "learn-terraform-azure"
-  #   }
-  # }
+  cloud {
+    organization = "test-organization-name-001"
+    workspaces {
+      name = "learn-terraform-azure"
+    }
+  }
 }
 
 # provider "docker" {
